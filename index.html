@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Infinity Infotech — Coming Soon</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<!-- shared gradient defs -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8af6ff"/>
+      <stop offset="45%" stop-color="#1ea6c4"/>
+      <stop offset="100%" stop-color="#0a2535"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6df0fb" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#6df0fb" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#6df0fb" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8af6ff"/>
+      <stop offset="100%" stop-color="#0e6f86"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c3b52"/>
+      <stop offset="100%" stop-color="#081522"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd596"/>
+      <stop offset="100%" stop-color="#ff9a3c"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="gstin">GSTIN NO.<span>27AQPPH4323J1ZN</span></div>
+  <div class="contact">
+    <strong>Omkar Hake</strong>
+    +91 8484908939
+  </div>
+</header>
+
+<main class="scene" id="scene">
+  <div class="orbit-field" id="orbitField">
+
+    <!-- the infinity orbit path -->
+    <svg class="orbit-svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+      <path class="orbit-path" d="M400,200 C400,117 333,50 250,50 C167,50 100,117 100,200 C100,283 167,350 250,350 C333,350 400,283 400,200 C400,117 467,50 550,50 C633,50 700,117 700,200 C700,283 633,350 550,350 C467,350 400,283 400,200 Z"/>
+    </svg>
+
+    <!-- central infinity brand mark -->
+    <div class="logo-core">
+      <svg viewBox="0 0 240 120">
+        <path class="logo-glow" d="M120,60 C120,32 92,10 60,10 C28,10 0,32 0,60 C0,88 28,110 60,110 C92,110 120,88 120,60 C120,32 148,10 180,10 C212,10 240,32 240,60 C240,88 212,110 180,110 C148,110 120,88 120,60 Z"
+              fill="none" stroke="url(#logoGrad)" stroke-width="34" stroke-linecap="round"/>
+        <path d="M120,60 C120,32 92,10 60,10 C28,10 0,32 0,60 C0,88 28,110 60,110 C92,110 120,88 120,60 C120,32 148,10 180,10 C212,10 240,32 240,60 C240,88 212,110 180,110 C148,110 120,88 120,60 Z"
+              fill="none" stroke="url(#logoGrad)" stroke-width="22" stroke-linecap="round"/>
+        <!-- twist shadow at the crossing point -->
+        <ellipse cx="120" cy="60" rx="16" ry="22" fill="#04141c" opacity="0.55" transform="rotate(45 120 60)"/>
+        <!-- gloss highlight -->
+        <ellipse cx="48" cy="34" rx="22" ry="10" fill="#ffffff" opacity="0.35" transform="rotate(-25 48 34)"/>
+        <ellipse cx="168" cy="34" rx="22" ry="10" fill="#ffffff" opacity="0.35" transform="rotate(-25 168 34)"/>
+      </svg>
+    </div>
+
+    <!-- floating devices -->
+    <div class="device d1">
+      <div class="device-inner" aria-label="Refurbished laptops">
+        <svg viewBox="0 0 100 100">
+          <rect x="22" y="20" width="56" height="34" rx="3" fill="url(#bodyGrad)"/>
+          <rect x="27" y="25" width="46" height="24" rx="1.5" fill="url(#screenGrad)"/>
+          <rect x="31" y="30" width="20" height="3" rx="1.5" fill="#0a2535" opacity="0.6"/>
+          <rect x="31" y="36" width="30" height="3" rx="1.5" fill="#0a2535" opacity="0.4"/>
+          <path d="M12,58 L88,58 L94,68 L6,68 Z" fill="url(#bodyGrad)"/>
+          <circle cx="78" cy="22" r="11" fill="url(#amberGrad)"/>
+          <path d="M73,22 L77,26 L84,17" fill="none" stroke="#5a2e00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="device d2">
+      <div class="device-inner" aria-label="Workstations and networking">
+        <svg viewBox="0 0 100 100">
+          <rect x="14" y="18" width="48" height="34" rx="3" fill="url(#bodyGrad)"/>
+          <rect x="18" y="22" width="40" height="24" rx="1.5" fill="url(#screenGrad)"/>
+          <rect x="22" y="27" width="14" height="3" fill="#0a2535" opacity="0.55"/>
+          <rect x="22" y="33" width="22" height="3" fill="#0a2535" opacity="0.35"/>
+          <rect x="60" y="28" width="28" height="22" rx="3" fill="url(#bodyGrad)"/>
+          <rect x="63" y="31" width="22" height="14" rx="1.5" fill="url(#screenGrad)" opacity="0.85"/>
+          <rect x="34" y="52" width="8" height="8" fill="url(#bodyGrad)"/>
+          <rect x="14" y="64" width="56" height="12" rx="3" fill="url(#bodyGrad)"/>
+          <circle cx="22" cy="70" r="2" fill="url(#screenGrad)"/>
+          <circle cx="30" cy="70" r="2" fill="url(#screenGrad)"/>
+          <circle cx="38" cy="70" r="2" fill="url(#screenGrad)"/>
+          <circle cx="46" cy="70" r="2" fill="url(#screenGrad)"/>
+          <circle cx="54" cy="70" r="2" fill="url(#screenGrad)"/>
+          <circle cx="62" cy="70" r="2" fill="url(#screenGrad)"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="device d3">
+      <div class="device-inner" aria-label="Networking and firewalls">
+        <svg viewBox="0 0 100 100">
+          <rect x="14" y="44" width="72" height="22" rx="5" fill="url(#bodyGrad)"/>
+          <line x1="28" y1="44" x2="14" y2="20" stroke="url(#screenGrad)" stroke-width="4" stroke-linecap="round"/>
+          <line x1="50" y1="44" x2="50" y2="16" stroke="url(#screenGrad)" stroke-width="4" stroke-linecap="round"/>
+          <line x1="72" y1="44" x2="86" y2="20" stroke="url(#screenGrad)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="14" cy="18" r="4" fill="url(#amberGrad)"/>
+          <circle cx="50" cy="14" r="4" fill="url(#amberGrad)"/>
+          <circle cx="86" cy="18" r="4" fill="url(#amberGrad)"/>
+          <circle cx="26" cy="55" r="3" fill="url(#screenGrad)"/>
+          <circle cx="38" cy="55" r="3" fill="url(#screenGrad)"/>
+          <circle cx="50" cy="55" r="3" fill="url(#amberGrad)"/>
+          <circle cx="62" cy="55" r="3" fill="url(#screenGrad)"/>
+          <circle cx="74" cy="55" r="3" fill="url(#screenGrad)"/>
+          <path d="M30,66 C30,82 70,82 70,90" fill="none" stroke="url(#bodyGrad)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="device d4">
+      <div class="device-inner" aria-label="CCTV and security">
+        <svg viewBox="0 0 100 100">
+          <rect x="6" y="10" width="14" height="14" rx="2" fill="url(#bodyGrad)"/>
+          <path d="M13,24 L13,38" stroke="url(#bodyGrad)" stroke-width="3"/>
+          <path d="M16,38 L60,38" stroke="url(#bodyGrad)" stroke-width="3" stroke-linecap="round"/>
+          <rect x="46" y="28" width="46" height="24" rx="6" fill="url(#bodyGrad)"/>
+          <circle cx="84" cy="40" r="11" fill="url(#screenGrad)"/>
+          <circle cx="84" cy="40" r="5" fill="#04141c"/>
+          <circle cx="80" cy="36" r="2" fill="#ffffff" opacity="0.7"/>
+          <path d="M62,18 A18,18 0 0 1 78,18" fill="none" stroke="url(#amberGrad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+          <rect x="14" y="62" width="72" height="26" rx="3" fill="url(#bodyGrad)"/>
+          <rect x="19" y="67" width="29" height="16" rx="1.5" fill="url(#screenGrad)" opacity="0.85"/>
+          <rect x="52" y="67" width="29" height="16" rx="1.5" fill="url(#screenGrad)" opacity="0.55"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="device d5">
+      <div class="device-inner" aria-label="IT support and intercom">
+        <svg viewBox="0 0 100 100">
+          <path d="M22,46 A28,28 0 0 1 78,46" fill="none" stroke="url(#screenGrad)" stroke-width="6" stroke-linecap="round"/>
+          <rect x="14" y="42" width="14" height="22" rx="6" fill="url(#bodyGrad)"/>
+          <rect x="72" y="42" width="14" height="22" rx="6" fill="url(#bodyGrad)"/>
+          <path d="M28,60 C28,72 42,72 42,80" fill="none" stroke="url(#screenGrad)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="42" cy="82" r="4" fill="url(#amberGrad)"/>
+          <g transform="translate(58,60) rotate(40)">
+            <rect x="-3" y="-22" width="6" height="34" rx="3" fill="url(#amberGrad)"/>
+            <rect x="-9" y="-26" width="18" height="10" rx="3" fill="url(#bodyGrad)"/>
+          </g>
+          <g transform="translate(74,72) rotate(-30)">
+            <rect x="-2.5" y="-16" width="5" height="26" rx="2.5" fill="url(#bodyGrad)"/>
+            <circle cx="0" cy="-18" r="6" fill="none" stroke="url(#amberGrad)" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="content">
+    <h1 class="brand"><span class="a">Infinity</span> <span class="b">Infotech</span></h1>
+    <p class="tagline">IT Sales &amp; Solutions</p>
+
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <span>Refurbished Laptops</span>
+        <span>Workstations</span>
+        <span>Networking</span>
+        <span>Software Licenses</span>
+        <span>Servers</span>
+        <span>Firewalls</span>
+        <span>IT Support</span>
+        <span>CCTV</span>
+        <span>Intercom</span>
+        <span>Refurbished Laptops</span>
+        <span>Workstations</span>
+        <span>Networking</span>
+        <span>Software Licenses</span>
+        <span>Servers</span>
+        <span>Firewalls</span>
+        <span>IT Support</span>
+        <span>CCTV</span>
+        <span>Intercom</span>
+      </div>
+    </div>
+
+    <div class="coming-soon">
+      <span>Coming</span><span>Soon</span>
+    </div>
+
+    <p class="sub">
+      We're looping back online with a brand new home for everything we sell and support —
+      from <strong>refurbished laptops</strong> to <strong>full network installs</strong>.
+      Leave your email and be first to know when we go live.
+    </p>
+
+    <form class="notify" id="notifyForm">
+      <input type="email" id="notifyEmail" placeholder="you@email.com" required aria-label="Email address" />
+      <button type="submit">Notify Me</button>
+    </form>
+    <div class="notify-msg" id="notifyMsg" role="status"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="brand-mini"><span class="a">∞</span> Infinity Infotech</div>
+  <div class="links">
+    <a href="mailto:infinityinfotech11@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      infinityinfotech11@gmail.com
+    </a>
+    <a href="tel:+918484908939">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      +91 8484908939
+    </a>
+  </div>
+  <div class="addr">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:6px;width:14px;height:14px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Sai Sanskar Residency, Flat No-103, Newale Wasti, Chikhali, Pune 411062.
+  </div>
+</footer>
+
+<script>
+  // gentle 3D parallax tilt of the orbit field on pointer move
+  const orbitField = document.getElementById('orbitField');
+  const scene = document.getElementById('scene');
+  scene.addEventListener('mousemove', (e) => {
+    const rect = scene.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    orbitField.style.setProperty('--ry', (x * 14) + 'deg');
+    orbitField.style.setProperty('--rx', (-y * 10) + 'deg');
+  });
+  scene.addEventListener('mouseleave', () => {
+    orbitField.style.setProperty('--rx', '0deg');
+    orbitField.style.setProperty('--ry', '0deg');
+  });
+
+  // notify form (front-end only placeholder)
+  const form = document.getElementById('notifyForm');
+  const msg = document.getElementById('notifyMsg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = document.getElementById('notifyEmail').value.trim();
+    if (email) {
+      msg.textContent = "Thanks! We'll let you know the moment infinityinfotech.com is live.";
+      form.reset();
+    }
+  });
+</script>
+
+</body>
+</html>
